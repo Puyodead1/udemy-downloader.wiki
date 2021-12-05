@@ -1,4 +1,4 @@
-# Locate Chrome Install Folder
+## Locate Chrome Install Folder
 - Close Chrome if open
 - Select and Right Click Chrome shortcut
 
@@ -10,6 +10,7 @@
 ![](https://i.imgur.com/UXdZG2F.png)
 
 - Navigate to the `WidevineCdm\_platform_specific\win_x64` folder
+## Overwrite CDM
 - Download Widevine CDM 2209: https://dl.google.com/edgedl/widevine-cdm/4.10.2209.0-win-x64.zip
 - Copy and replace the following files:
   - widevinecdm.dll
